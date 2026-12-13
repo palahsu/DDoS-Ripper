@@ -10,7 +10,7 @@ From a higher level, the DDOS attack is like an unexpected traffic jam stuck on 
 
 ![dddd](https://user-images.githubusercontent.com/49250151/96265488-57e53d00-0f7a-11eb-8936-ce2e9a2c42cd.PNG)
 
-`<a href="https://ipstress.st/register?ref=ripper"><img src="https://github.com/user-attachments/assets/83dfc62c-e85c-48a3-b540-7373680196d8" width="728" height="90" alt="aeza"></a>`
+<a href="https://ipstress.st/register?ref=ripper"><img src="https://github.com/user-attachments/assets/18e6ec38-ef1e-4f18-9a89-af5404ce4840" width="728" height="90" alt="aeza"></a>
 
 ## For Termux
 To use the DRipper type the following commands in Termux:
